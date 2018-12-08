@@ -1,9 +1,17 @@
 **Обшая информация**
 
-**1-ый семестр**
+<details>
+<summary><b>1-ый семестр</b></summary>
+</details>
 
-**2-ой семестр**
+<details>
+<summary><b>2-ой семестр</b></summary>
+</details>
 
-**3-ий семестр**
+<details>
+<summary><b>3-ий семестр</b></summary>
+</details>
 
-**4-ый семестр**
+<details>
+<summary><b>4-ый семестр</b></summary>
+</details>
