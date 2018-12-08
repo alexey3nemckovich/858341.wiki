@@ -1,5 +1,10 @@
 <details>
 <summary><b>Общая информация</b></summary>
+* 
+* 
+* 
+* 
+* 
 </details>
 <br>
 
