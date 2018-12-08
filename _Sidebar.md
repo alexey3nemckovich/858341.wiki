@@ -1,4 +1,7 @@
-**Обшая информация**
+<details>
+<summary><b>Общая информация</b></summary>
+</details>
+<br>
 
 <details>
 <summary><b>1-ый семестр</b></summary>
