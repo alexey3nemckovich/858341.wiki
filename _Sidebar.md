@@ -15,13 +15,13 @@
 <details>
 <summary><b>1-ый семестр</b></summary>
 <ul>
-<li> <a href = ""> Основное </a> </li>
-<li> <a href = ""> Список группы </a> </li>
-<li> <a href = ""> Списки подгрупп </a> </li>
-<li> <a href = ""> Темы магистерских </a> </li>
-<li> <a href = ""> Google диск со всеми материалами </a> </li>
-<li> <a href = ""> Telegram контакты </a> </li>
-<li> <a href = ""> Контакты </a> </li>
+<li> <a href = ""> Предметы и преподы (общее) </a> </li>
+<li> <a href = ""> Экзаменационная сессия </a> </li>
+<li> <a href = ""> СТОД </a> </li>
+<li> <a href = ""> МиМППП </a> </li>
+<li> <a href = ""> ОЭДвСС (ЦОС) </a> </li>
+<li> <a href = ""> ССППО </a> </li>
+<li> <a href = ""> ТПпУБД </a> </li>
 </ul>
 </details>
 <br>
